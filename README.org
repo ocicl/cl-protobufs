@@ -4,7 +4,7 @@ Common Lisp protocol buffer implementation.
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/qitab/cl-protobufs.git |
-| commit  | 85b2b31                                       |
+| commit  | 972a387                                       |
 | systems | cl-protobufs                                  |
 |---------+-----------------------------------------------|
  
